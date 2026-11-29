@@ -20,8 +20,8 @@
     "go-fara-frontiere.prefs.v1",
     "go-fara-frontiere.save.v1"
   ],
-  "sizeBytes": 1257832,
-  "sha256": "5cb7fb3fb476afa1bfbb1cb71b937b1c0e20a2c3fc8d19a7911c288e3d0fb22f",
+  "sizeBytes": 1259772,
+  "sha256": "6cb2bc97ea8d8c3a72d21f362fcb2164f43381c05526a3f0c649d04992bc023e",
   "csp": {
     "present": true,
     "directives": {

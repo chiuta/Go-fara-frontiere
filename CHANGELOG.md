@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## Nepublicat
+
+- Nou: în „Despre”, butonul „Resetează statisticile” șterge (după confirmare) contorul local de partide jucate/câștigate; texte în 8 limbi (cele neromâne asistate de AI); test `tests/stats-reset.test.mjs`.
+
 ## 2.3.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
