@@ -187,11 +187,11 @@ replacing a game in progress (from the atlas, from an SGF record, or when starti
 ### 11 October 2026
 - Accessibility: the tab bar is wrapped in a `<nav>` landmark, the support widget has a landmark role; axe-core reports 0 violations at 1280 and 360 px.
 - Fixed the HTML: removed a duplicate `</body></html>` at the end of the file; the script's CSP hash was recalculated (verified with CSP active, no bypass).
-- License: the "license not declared" note in the app was replaced with the MIT license, in line with the `LICENSE` file.
+- License: the "license not declared" note in the app was replaced with the Apache License 2.0, in line with the `LICENSE` file.
 
 ## License
 
-MIT — see the `LICENSE` file
+Apache-2.0 — see the `LICENSE` file
 
 ## Author
 
@@ -199,4 +199,4 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Summary
 
-Single-file offline Go (Baduk/Weiqi/Igo): 5×5–19×19, Japanese/Chinese/AGA/Tromp–Taylor rules (⚠ approximations documented), handicap 2–9, MCTS AI (5 levels, Web Worker), two-player, 2v2 Rengo, Atari-Go/Ponnuki-Go, NoGo, Phantom Go ⚠, byo-yomi clock, 6 interactive lessons, 12 tsume problems each confirmed by a brute-force solver, SGF import/export with a strict parser. UI in 8 languages (6 machine-translated, unverified), long texts translated too. New in 1.1.0: two-player over WebRTC with manual/QR signalling (no server, lockstep), local fixed-seed MCTS analyzer and game review, date-seeded daily challenge, "why can't I move?" explanations, keyboard play with spoken announcements, local Elo tournament. Engine tested against an independent flood-fill reference on 100,000 random positions, 500 AI-vs-AI games on 9×9 and 100 on 13×13 without illegal moves. No network, no telemetry. License: MIT (see LICENSE).
+Single-file offline Go (Baduk/Weiqi/Igo): 5×5–19×19, Japanese/Chinese/AGA/Tromp–Taylor rules (⚠ approximations documented), handicap 2–9, MCTS AI (5 levels, Web Worker), two-player, 2v2 Rengo, Atari-Go/Ponnuki-Go, NoGo, Phantom Go ⚠, byo-yomi clock, 6 interactive lessons, 12 tsume problems each confirmed by a brute-force solver, SGF import/export with a strict parser. UI in 8 languages (6 machine-translated, unverified), long texts translated too. New in 1.1.0: two-player over WebRTC with manual/QR signalling (no server, lockstep), local fixed-seed MCTS analyzer and game review, date-seeded daily challenge, "why can't I move?" explanations, keyboard play with spoken announcements, local Elo tournament. Engine tested against an independent flood-fill reference on 100,000 random positions, 500 AI-vs-AI games on 9×9 and 100 on 13×13 without illegal moves. No network, no telemetry. License: Apache-2.0 (see LICENSE).

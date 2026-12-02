@@ -192,11 +192,11 @@ fff-kit 1.1.2: PBKDF2 600 000 iterații, protecție anti-clickjacking.
 ### 11 octombrie 2026
 - Accesibilitate: bara de file este încadrată într-un reper `<nav>`, widgetul de sprijin are rol de reper; axe-core raportează 0 încălcări la 1280 și 360 px.
 - Reparat HTML-ul: eliminat un `</body></html>` duplicat de la sfârșitul fișierului; hash-ul CSP al scriptului a fost recalculat (verificat cu CSP activ, fără bypass).
-- Licență: mențiunea „licență nedeclarată” din aplicație a fost înlocuită cu licența MIT, conform fișierului `LICENSE`.
+- Licență: mențiunea „licență nedeclarată” din aplicație a fost înlocuită cu licența Apache-2.0, conform fișierului `LICENSE`.
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`
+Apache-2.0 — vezi fișierul `LICENSE`
 
 ## Autor
 
@@ -204,4 +204,4 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Rezumat
 
-Go (Baduk/Weiqi/Igo) offline într-un singur fișier: 5×5–19×19, reguli japoneze/chineze/AGA/Tromp–Taylor (⚠ aproximări documentate), handicap 2–9, AI MCTS (5 niveluri, Web Worker), doi jucători, Rengo 2 contra 2, Atari-Go/Ponnuki-Go, NoGo, Phantom Go ⚠, ceas byo-yomi, 6 lecții interactive, 12 probleme tsume, fiecare confirmată de un solver prin forță brută, import/export SGF cu parser strict. Interfață în 8 limbi (6 traduse automat, neverificate), texte lungi traduse și ele. Noutăți în 1.1.0: joc în doi prin WebRTC cu semnalizare manuală/QR (fără server, lockstep), analizor MCTS local cu sămânță fixă și revizuirea partidelor, provocare zilnică pe bază de dată, explicații „de ce nu pot muta?”, joc cu tastatura cu anunțuri vocale, turneu Elo local. Motorul a fost testat față de o referință independentă flood-fill pe 100.000 de poziții aleatorii, 500 de partide AI contra AI pe 9×9 și 100 pe 13×13, fără mutări ilegale. Fără rețea, fără telemetrie. Licență: MIT (vezi LICENSE).
+Go (Baduk/Weiqi/Igo) offline într-un singur fișier: 5×5–19×19, reguli japoneze/chineze/AGA/Tromp–Taylor (⚠ aproximări documentate), handicap 2–9, AI MCTS (5 niveluri, Web Worker), doi jucători, Rengo 2 contra 2, Atari-Go/Ponnuki-Go, NoGo, Phantom Go ⚠, ceas byo-yomi, 6 lecții interactive, 12 probleme tsume, fiecare confirmată de un solver prin forță brută, import/export SGF cu parser strict. Interfață în 8 limbi (6 traduse automat, neverificate), texte lungi traduse și ele. Noutăți în 1.1.0: joc în doi prin WebRTC cu semnalizare manuală/QR (fără server, lockstep), analizor MCTS local cu sămânță fixă și revizuirea partidelor, provocare zilnică pe bază de dată, explicații „de ce nu pot muta?”, joc cu tastatura cu anunțuri vocale, turneu Elo local. Motorul a fost testat față de o referință independentă flood-fill pe 100.000 de poziții aleatorii, 500 de partide AI contra AI pe 9×9 și 100 pe 13×13, fără mutări ilegale. Fără rețea, fără telemetrie. Licență: Apache-2.0 (vezi LICENSE).

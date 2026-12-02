@@ -183,11 +183,11 @@ egy folyamatban lévő játszma cseréje (az atlaszból, SGF-felvételből vagy 
 ### 2026. október 11.
 - Hozzáférhetőség: a fülsáv `<nav>` landmarkba van foglalva, a támogatási widgetnek landmark szerepe van; az axe-core 0 szabálysértést jelez 1280 és 360 px mellett.
 - Kijavított HTML: eltávolítottunk egy kettőzött `</body></html>`-t a fájl végéről; a szkript CSP-hash-ét újraszámoltuk (aktív CSP mellett ellenőrizve, kijátszás nélkül).
-- Licenc: az alkalmazásban a „licenc nincs megadva” megjegyzést az MIT licenc váltotta fel, a `LICENSE` fájlnak megfelelően.
+- Licenc: az alkalmazásban a „licenc nincs megadva” megjegyzést az Apache-2.0 licenc váltotta fel, a `LICENSE` fájlnak megfelelően.
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt
+Apache-2.0 — lásd a `LICENSE` fájlt
 
 ## Szerző
 
@@ -195,4 +195,4 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Összefoglaló
 
-Egyetlen fájlos offline Go (Baduk/Weiqi/Igo): 5×5–19×19, japán/kínai/AGA/Tromp–Taylor szabályok (⚠ közelítések dokumentálva), előnyadás 2–9, MCTS MI (5 szint, Web Worker), kétszemélyes játék, 2:2 Rengo, Atari-Go/Ponnuki-Go, NoGo, Phantom Go ⚠, byo-yomi óra, 6 interaktív lecke, 12 tsumego-feladat, mindegyiket nyers erős megoldó erősítette meg, SGF-import/-export szigorú elemzővel. Felület 8 nyelven (6 gépi fordítású, ellenőrizetlen), a hosszú szövegek is lefordítva. Újdonságok az 1.1.0-ban: kétszemélyes játék WebRTC-n keresztül kézi/QR-jelzéssel (szerver nélkül, lockstep), helyi, rögzített seedű MCTS-elemző és játszma-áttekintés, dátum alapú napi kihívás, „miért nem léphetek?” magyarázatok, billentyűzetes játék kimondott bejelentésekkel, helyi Elo-torna. A motort egy független flood-fill referenciával teszteltük 100 000 véletlen pozíción, 500 MI–MI játszmán 9×9-en és 100-on 13×13-on szabálytalan lépés nélkül. Hálózat nélkül, telemetria nélkül. Licenc: MIT (lásd LICENSE).
+Egyetlen fájlos offline Go (Baduk/Weiqi/Igo): 5×5–19×19, japán/kínai/AGA/Tromp–Taylor szabályok (⚠ közelítések dokumentálva), előnyadás 2–9, MCTS MI (5 szint, Web Worker), kétszemélyes játék, 2:2 Rengo, Atari-Go/Ponnuki-Go, NoGo, Phantom Go ⚠, byo-yomi óra, 6 interaktív lecke, 12 tsumego-feladat, mindegyiket nyers erős megoldó erősítette meg, SGF-import/-export szigorú elemzővel. Felület 8 nyelven (6 gépi fordítású, ellenőrizetlen), a hosszú szövegek is lefordítva. Újdonságok az 1.1.0-ban: kétszemélyes játék WebRTC-n keresztül kézi/QR-jelzéssel (szerver nélkül, lockstep), helyi, rögzített seedű MCTS-elemző és játszma-áttekintés, dátum alapú napi kihívás, „miért nem léphetek?” magyarázatok, billentyűzetes játék kimondott bejelentésekkel, helyi Elo-torna. A motort egy független flood-fill referenciával teszteltük 100 000 véletlen pozíción, 500 MI–MI játszmán 9×9-en és 100-on 13×13-on szabálytalan lépés nélkül. Hálózat nélkül, telemetria nélkül. Licenc: Apache-2.0 (lásd LICENSE).

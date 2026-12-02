@@ -183,11 +183,11 @@ das Ersetzen einer laufenden Partie (aus dem Atlas, aus einer SGF-Aufzeichnung o
 ### 11. Oktober 2026
 - Barrierefreiheit: Die Reiterleiste ist in ein `<nav>`-Landmark eingefasst, das Unterstützungs-Widget hat eine Landmark-Rolle; axe-core meldet 0 Verstöße bei 1280 und 360 px.
 - HTML repariert: ein doppeltes `</body></html>` am Dateiende entfernt; der CSP-Hash des Skripts wurde neu berechnet (mit aktiver CSP geprüft, ohne Umgehung).
-- Lizenz: Der Hinweis „Lizenz nicht deklariert“ in der Anwendung wurde durch die MIT-Lizenz ersetzt, entsprechend der Datei `LICENSE`.
+- Lizenz: Der Hinweis „Lizenz nicht deklariert“ in der Anwendung wurde durch die Apache-2.0-Lizenz ersetzt, entsprechend der Datei `LICENSE`.
 
 ## Lizenz
 
-MIT — siehe die Datei `LICENSE`
+Apache-2.0 — siehe die Datei `LICENSE`
 
 ## Autor
 
@@ -195,4 +195,4 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Zusammenfassung
 
-Offline-Go in einer Datei (Baduk/Weiqi/Igo): 5×5–19×19, japanische/chinesische/AGA-/Tromp–Taylor-Regeln (⚠ Näherungen dokumentiert), Vorgabe 2–9, MCTS-KI (5 Stufen, Web Worker), Zweispieler, Rengo 2 gegen 2, Atari-Go/Ponnuki-Go, NoGo, Phantom Go ⚠, Byo-yomi-Uhr, 6 interaktive Lektionen, 12 Tsumego-Aufgaben, jede von einem Brute-Force-Solver bestätigt, SGF-Import/-Export mit strengem Parser. Oberfläche in 8 Sprachen (6 maschinell übersetzt, ungeprüft), lange Texte ebenfalls übersetzt. Neu in 1.1.0: Zweispielerpartie über WebRTC mit manueller/QR-Signalisierung (ohne Server, Lockstep), lokaler MCTS-Analysator mit festem Seed und Partieauswertung, datumsbasierte Tagesaufgabe, Erklärungen „Warum kann ich nicht ziehen?“, Tastaturspiel mit gesprochenen Ansagen, lokales Elo-Turnier. Engine gegen eine unabhängige Flood-Fill-Referenz an 100.000 Zufallsstellungen getestet, 500 KI-gegen-KI-Partien auf 9×9 und 100 auf 13×13 ohne regelwidrige Züge. Kein Netzwerk, keine Telemetrie. Lizenz: MIT (siehe LICENSE).
+Offline-Go in einer Datei (Baduk/Weiqi/Igo): 5×5–19×19, japanische/chinesische/AGA-/Tromp–Taylor-Regeln (⚠ Näherungen dokumentiert), Vorgabe 2–9, MCTS-KI (5 Stufen, Web Worker), Zweispieler, Rengo 2 gegen 2, Atari-Go/Ponnuki-Go, NoGo, Phantom Go ⚠, Byo-yomi-Uhr, 6 interaktive Lektionen, 12 Tsumego-Aufgaben, jede von einem Brute-Force-Solver bestätigt, SGF-Import/-Export mit strengem Parser. Oberfläche in 8 Sprachen (6 maschinell übersetzt, ungeprüft), lange Texte ebenfalls übersetzt. Neu in 1.1.0: Zweispielerpartie über WebRTC mit manueller/QR-Signalisierung (ohne Server, Lockstep), lokaler MCTS-Analysator mit festem Seed und Partieauswertung, datumsbasierte Tagesaufgabe, Erklärungen „Warum kann ich nicht ziehen?“, Tastaturspiel mit gesprochenen Ansagen, lokales Elo-Turnier. Engine gegen eine unabhängige Flood-Fill-Referenz an 100.000 Zufallsstellungen getestet, 500 KI-gegen-KI-Partien auf 9×9 und 100 auf 13×13 ohne regelwidrige Züge. Kein Netzwerk, keine Telemetrie. Lizenz: Apache-2.0 (siehe LICENSE).

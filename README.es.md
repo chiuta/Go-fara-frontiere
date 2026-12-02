@@ -183,11 +183,11 @@ reemplazar una partida en curso (desde el atlas, desde un registro SGF o al inic
 ### 11 de octubre de 2026
 - Accesibilidad: la barra de pestañas está envuelta en una región `<nav>`, el widget de apoyo tiene rol de región; axe-core informa de 0 infracciones a 1280 y 360 px.
 - HTML reparado: se eliminó un `</body></html>` duplicado al final del archivo; el hash CSP del script se recalculó (verificado con CSP activa, sin elusión).
-- Licencia: la mención «licencia no declarada» de la aplicación se sustituyó por la licencia MIT, conforme al archivo `LICENSE`.
+- Licencia: la mención «licencia no declarada» de la aplicación se sustituyó por la licencia Apache-2.0, conforme al archivo `LICENSE`.
 
 ## Licencia
 
-MIT — véase el archivo `LICENSE`
+Apache-2.0 — véase el archivo `LICENSE`
 
 ## Autor
 
@@ -195,4 +195,4 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Resumen
 
-Go sin conexión en un único archivo (Baduk/Weiqi/Igo): 5×5–19×19, reglas japonesas/chinas/AGA/Tromp–Taylor (aproximaciones ⚠ documentadas), handicap 2–9, IA MCTS (5 niveles, Web Worker), dos jugadores, Rengo 2 contra 2, Atari-Go/Ponnuki-Go, NoGo, Phantom Go ⚠, reloj byo-yomi, 6 lecciones interactivas, 12 problemas de tsumego confirmados cada uno por un solucionador de fuerza bruta, importación/exportación SGF con analizador estricto. Interfaz en 8 idiomas (6 traducidos automáticamente, sin verificar), textos largos también traducidos. Novedades de la 1.1.0: partida de dos mediante WebRTC con señalización manual/QR (sin servidor, lockstep), analizador MCTS local de semilla fija y revisión de partida, reto del día basado en la fecha, explicaciones «¿por qué no puedo jugar?», juego con teclado y anuncios hablados, torneo Elo local. Motor probado frente a una referencia independiente de flood-fill con 100 000 posiciones aleatorias, 500 partidas IA contra IA en 9×9 y 100 en 13×13 sin jugadas ilegales. Sin red, sin telemetría. Licencia: MIT (véase LICENSE).
+Go sin conexión en un único archivo (Baduk/Weiqi/Igo): 5×5–19×19, reglas japonesas/chinas/AGA/Tromp–Taylor (aproximaciones ⚠ documentadas), handicap 2–9, IA MCTS (5 niveles, Web Worker), dos jugadores, Rengo 2 contra 2, Atari-Go/Ponnuki-Go, NoGo, Phantom Go ⚠, reloj byo-yomi, 6 lecciones interactivas, 12 problemas de tsumego confirmados cada uno por un solucionador de fuerza bruta, importación/exportación SGF con analizador estricto. Interfaz en 8 idiomas (6 traducidos automáticamente, sin verificar), textos largos también traducidos. Novedades de la 1.1.0: partida de dos mediante WebRTC con señalización manual/QR (sin servidor, lockstep), analizador MCTS local de semilla fija y revisión de partida, reto del día basado en la fecha, explicaciones «¿por qué no puedo jugar?», juego con teclado y anuncios hablados, torneo Elo local. Motor probado frente a una referencia independiente de flood-fill con 100 000 posiciones aleatorias, 500 partidas IA contra IA en 9×9 y 100 en 13×13 sin jugadas ilegales. Sin red, sin telemetría. Licencia: Apache-2.0 (véase LICENSE).
