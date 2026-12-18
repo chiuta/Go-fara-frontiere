@@ -20,8 +20,8 @@
     "go-fara-frontiere.prefs.v1",
     "go-fara-frontiere.save.v1"
   ],
-  "sizeBytes": 1281199,
-  "sha256": "fe595ddc93096d62d724d9af404a9829cb204e88b31f0529a77ffcc2f2d98b29",
+  "sizeBytes": 1310797,
+  "sha256": "6d6dbf09e0fdcce0aa7b7a90475ff271f6161bc809e9075c468cb01f68229e90",
   "csp": {
     "present": true,
     "directives": {
@@ -65,6 +65,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -85,6 +86,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -93,5 +95,16 @@
       "tts"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 54,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
