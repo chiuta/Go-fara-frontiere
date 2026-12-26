@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "go-fara-frontiere",
   "name": "Go fără frontiere",
-  "version": "2.3.5",
-  "updated": "2026-12-13",
+  "version": "2.4.0",
+  "updated": "2026-12-26",
   "description": "Go (Baduk, Weiqi, Igo) offline într-un singur fișier HTML: reguli, adversar AI (MCTS), variante, lecții, probleme tsume verificate și SGF.",
   "egress": [],
   "permissions": [
@@ -20,8 +20,8 @@
     "go-fara-frontiere.prefs.v1",
     "go-fara-frontiere.save.v1"
   ],
-  "sizeBytes": 1321165,
-  "sha256": "6d9d6139b2a95b60ca348d59685f6b2a8727a8fbb49e6556bd833b8850bc6462",
+  "sizeBytes": 1321844,
+  "sha256": "4be7924d9be76b9123e4e3110c13a709be4cbdd9cf20fe7ac3ebfa9343c460a8",
   "csp": {
     "present": true,
     "directives": {
